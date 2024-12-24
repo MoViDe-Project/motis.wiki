@@ -6,10 +6,10 @@ TODO
 
 ## Ressources
 
-- Writing an action: https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions#onworkflow_dispatch
+- Writing an action: https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions
 
 - Testing in Svelte: https://svelte.dev/docs/svelte/testing
 
-- Vitest: https://vitest.dev/guide/#configuring-vitest
+- Vitest: https://vitest.dev/guide
 
 - Playwright: https://playwright.dev/docs/intro
