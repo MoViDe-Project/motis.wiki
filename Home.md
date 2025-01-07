@@ -4,9 +4,10 @@ MoViDe is a fork of MOTIS including a visual debugger.
 
 TODO
 
-# Front End
+## Front End
+- [[shadcn-svelte]]
 
-# Communication with MOTIS
+## Communication with MOTIS
 
-# Testing
+## Testing
 - [Testing](Testing)
