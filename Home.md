@@ -1,8 +1,6 @@
-Welcome to the motis wiki of the MoViDe project!
+Welcome to the MoViDe wiki!
 
-MoViDe is a fork of MOTIS including a visual debugger.
-
-TODO
+This fork aims to enhance MOTIS debugging by introducing a visual debugging tool.
 
 ## Front End
 - [shadcn-svelte](shadcn%E2%80%90svelte)
