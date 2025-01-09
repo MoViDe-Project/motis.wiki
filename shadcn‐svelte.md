@@ -10,3 +10,7 @@ A few things to consider:
 npx shadcn-svelte@latest add label
 ```
 more info can be found in the [Documentation](https://www.shadcn-svelte.com/docs).
+
+Possible errors: 
+- Error: Type 'string | ClassArray | ClassDictionary | null | undefined' is not assignable to type 'ClassNameValue'.
+  - fix: https://github.com/huntabyte/shadcn-svelte/issues/1582
