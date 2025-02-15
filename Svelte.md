@@ -30,4 +30,15 @@ npx sv create my-app
 
 - TODO
 
+### ConnectionDetails.svelte
+
+- TODO
+
+### Route.svelte
+
+- TODO
+
+### Time.svelte
+
+- TODO
 ...
