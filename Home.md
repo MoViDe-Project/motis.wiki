@@ -11,3 +11,4 @@ This fork aims to enhance MOTIS debugging by introducing a visual debugging tool
 
 ## Testing
 - [Testing](Testing)
+- [Checklist for Code Reviews](Checklist)
