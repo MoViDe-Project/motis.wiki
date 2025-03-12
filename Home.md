@@ -9,4 +9,4 @@ A few things to note:
 
 - [Testing](Testing)
 
-- [Checklist for Code Reviews](Checklist)
+- [Code Review Checklist](Checklist)
