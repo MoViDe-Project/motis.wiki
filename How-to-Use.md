@@ -1,5 +1,3 @@
-## How to Use
-
 ### 1. Producing a query batch
 
 >MoViDe expects a very specific format for queries, an example is provided in [query-batch.json](./assets/Query-Batch.json).
