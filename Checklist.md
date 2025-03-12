@@ -1,7 +1,7 @@
 #### Readability
-- Easy to understand
-- Clear inputs, outputs, functionality
-- Meaningful variable/function/class names
+- Easy to understand?
+- Clear inputs, outputs, functionality?
+- Meaningful variable/function/class names?
 #### Maintainability
 - Tightly coupled?
 - Hard-coded configurations?
