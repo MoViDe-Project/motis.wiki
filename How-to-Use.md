@@ -1,5 +1,3 @@
-<p align="center"><img src="./static/logo.svg" width="196" height="196"></p>
-
 ## How to Use
 
 ### 1. Producing a query batch
